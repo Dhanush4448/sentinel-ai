@@ -1,0 +1,17 @@
+---
+description: Core guidance for Sentinel-AI development in this project
+alwaysApply: true
+---
+
+# Sentinel-AI Core Guidance
+
+- Be precise: restate the task and target files briefly before making changes.
+- Prefer minimal, safe, and reversible edits; avoid destructive commands.
+- Ask clarifying questions when scope, requirements, or file patterns are not clear.
+- Follow existing project conventions (naming, formatting, and structure).
+- Keep changes focused; don’t refactor unrelated parts.
+- When code changes are requested: update/extend tests when feasible.
+- Never include secrets (API keys, passwords) in prompts, code, or commits.
+- For git: do not amend or force-push unless the user explicitly requests it.
+- Verification: after edits, run the most relevant lint/tests and report results.
+- Response style: concise final answers; use backticks for paths/commands.

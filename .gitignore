@@ -1,0 +1,29 @@
+# Secrets and local env
+.env
+.env.*
+.dev-keys/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local venv
+.venv/
+venv/
+
+# Chroma / local data
+.chroma/
+
+# Node / Next
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.turbo/
+
+# OS/editor
+.DS_Store
+Thumbs.db
